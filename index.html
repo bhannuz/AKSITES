@@ -1,1 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AKSITES – all my web apps in one place</title>
+<meta name="description" content="AK Chits, GateBook, NaDukaan, SAP BW Interview, SmartSplitz, Goldz and FamilyCount – every web app in one place.">
+<meta name="theme-color" content="#0E1116">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%238AB4FF'/%3E%3Ctext x='16' y='22' font-size='16' font-weight='700' text-anchor='middle' font-family='Arial' fill='%230E1116'%3EAK%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0E1116;--card:#171B22;--line:#262C36;--ink:#EDEEF2;--mute:#A3A9B5;--accent:#8AB4FF;--bar:#2B3340}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,sans-serif;line-height:1.5}
+h1,h2,h3,.brand{font-family:"Space Grotesk",system-ui,sans-serif;margin:0}
+a{color:inherit;text-decoration:none}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:8px}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+header .wrap{height:72px;display:flex;align-items:center;justify-content:space-between}
+.brand{font-size:20px;font-weight:700}
+nav{display:flex;gap:28px;font-size:15px}
+nav a{color:var(--mute);min-height:44px;display:inline-flex;align-items:center}
+nav a:hover{color:var(--ink)}
+.hero{padding:72px 0 48px}
+.hero h1{font-size:clamp(40px,7vw,72px);line-height:1.02;max-width:900px}
+.hero p{color:var(--mute);font-size:19px;max-width:560px;margin:20px 0 0}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px;min-height:200px;display:flex;flex-direction:column;justify-content:space-between;gap:12px;transition:border-color .15s}
+.card:hover{border-color:var(--accent)}
+.card i{display:block;height:8px;border-radius:4px;background:var(--bar);width:70%}
+.card i+i{width:45%;margin-top:8px}
+.card h3{font-size:20px;margin-top:4px}
+.card small{color:var(--mute);font-size:13px}
+.card .go{color:var(--accent);font-size:14px;margin-top:8px;display:inline-block}
+.feat{grid-column:span 2;grid-row:span 2;background:var(--accent);border:0;color:#0E1116;padding:32px}
+.feat i{background:rgba(14,17,22,.25);height:12px}
+.feat h2{font-size:clamp(32px,4vw,44px);margin-top:6px}
+.feat small{color:#0E1116}
+.feat .go{color:#0E1116;font-weight:500}
+.feat:hover{border:0;filter:brightness(1.06)}
+.cta{grid-column:span 2;justify-content:center}
+.cta h3{font-size:24px}
+footer{margin-top:72px;border-top:1px solid var(--line)}
+footer .wrap{padding:40px 24px;display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;color:var(--mute)}
+footer .links{display:flex;gap:24px}
+footer a:hover{color:var(--ink)}
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.grid{grid-template-columns:1fr}.feat,.cta{grid-column:auto;grid-row:auto}.wrap{padding:0 20px}nav{gap:16px}.hero{padding-top:48px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="brand" href="https://bhannuz.github.io/AKSITES/">AKSITES</a>
+    <nav aria-label="Main">
+      <a href="#apps">Apps</a>
+      <a href="https://github.com/bhannuz" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+  </div>
+</header>
 
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <h1>Everything I’ve built, in one place.</h1>
+      <!-- EDIT: replace this line with a short intro about you -->
+      <p>Seven web apps, each a tap away.</p>
+    </div>
+  </section>
+
+  <section id="apps" aria-label="Web apps">
+    <div class="wrap">
+      <div class="grid">
+        <!-- EDIT: change the <small> text on each card to a short description -->
+        <a class="card feat" href="https://www.akchits.co.in" target="_blank" rel="noopener">
+          <div><i></i><i></i></div>
+          <div><small>akchits.co.in</small><h2>AK Chits</h2><span class="go">Open app</span></div>
+        </a>
+        <a class="card" href="https://www.gatebook.co.in" target="_blank" rel="noopener">
+          <div><i></i><i></i></div>
+          <div><small>gatebook.co.in</small><h3>GateBook</h3><span class="go">Open app</span></div>
+        </a>
+        <a class="card" href="https://bhannuz.github.io/NaDukaan/" target="_blank" rel="noopener">
+          <div><i></i><i></i></div>
+          <div><small>bhannuz.github.io/NaDukaan</small><h3>NaDukaan</h3><span class="go">Open app</span></div>
+        </a>
+        <a class="card" href="https://bhannuz.github.io/SAPBW-Interview/" target="_blank" rel="noopener">
+          <div><i></i><i></i></div>
+          <div><small>bhannuz.github.io/SAPBW-Interview</small><h3>SAP BW Interview</h3><span class="go">Open app</span></div>
+        </a>
+        <a class="card" href="https://bhannuz.github.io/smartsplitz/" target="_blank" rel="noopener">
+          <div><i></i><i></i></div>
+          <div><small>bhannuz.github.io/smartsplitz</small><h3>SmartSplitz</h3><span class="go">Open app</span></div>
+        </a>
+        <a class="card" href="https://bhannuz.github.io/goldz/" target="_blank" rel="noopener">
+          <div><i></i><i></i></div>
+          <div><small>bhannuz.github.io/goldz</small><h3>Goldz</h3><span class="go">Open app</span></div>
+        </a>
+        <a class="card" href="https://bhannuz.github.io/familycount/" target="_blank" rel="noopener">
+          <div><i></i><i></i></div>
+          <div><small>bhannuz.github.io/familycount</small><h3>FamilyCount</h3><span class="go">Open app</span></div>
+        </a>
+        <a class="card cta" href="https://github.com/bhannuz" target="_blank" rel="noopener">
+          <div><h3>See the source code</h3><small>All repositories live on GitHub.</small></div>
+          <span class="go">View GitHub profile</span>
+        </a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span class="brand" style="color:var(--ink)">AKSITES</span>
+    <span class="links">
+      <a href="https://bhannuz.github.io/AKSITES/">AKSITES home</a>
+      <a href="https://github.com/bhannuz" target="_blank" rel="noopener">GitHub</a>
+    </span>
+  </div>
+</footer>
+</body>
+</html>
